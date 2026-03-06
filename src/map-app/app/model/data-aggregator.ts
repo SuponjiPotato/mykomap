@@ -229,10 +229,12 @@ export class DataAggregator extends AggregatedData implements DataConsumer<Initi
   private onData(props: InitiativeObj, datasetId: string) {
     // Not all initiatives have activities
 
+    /*
     // If this initiative exists already, something is wrong!
     if (this.initiativesByUid[props.uri] !== undefined) {
       throw new Error(`duplicate initiative uri: ${props.uri}`);
     }
+    */
 
     // Set the dataset id
     props.dataset = datasetId;
